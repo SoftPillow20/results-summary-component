@@ -43,12 +43,12 @@ Users should be able to:
 
 ### What I learned
 
-I wanted to further solidify my understanding of how asynchronous programming works in JS. I noticed that this challenge has a local json file. At first, I was kind of thinking to just use the JSON object to convert the file and use that data normally, but I found an opportunity to practice async/await in this project.
+I initially use async/await to fetch the local json file. This might have sound dumb but I actually practicing how to do asynchronous programming in JavaScript.
 
-So what I did was, I treat the local json file as if it was a third party API, then I use the async/await to create and consume that promise that was created from async/await. This was not a breeze, I had a hard time creating the promise because there were tons of ways of making a promise not just with async/await but with the constructor function Promise.
+In the end, what I did was to import the local json file since I'm using a module and not a normal script.
 
-At the end though, I decided to use the async/await as it was the modern way of creating a promise (even if it was a syntactic sugar from the then, catch, and finally method).
+Lastly, I also added a small UI feature where the numbers have animation count up using CountUp.js. I've used parcel to run build my project and decided to deploy it in netlify to get familiarized with that app.
 
 ## Author
 
-- Frontend Mentor - [@yourusername](https://www.frontendmentor.io/profile/yourusername)
+- Frontend Mentor - [@SoftPillow20](https://www.frontendmentor.io/profile/yourusername)
