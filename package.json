@@ -1,0 +1,17 @@
+{
+  "name": "results-summary-component-main",
+  "version": "1.0.0",
+  "description": "This is a solution to the [Results summary component challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/results-summary-component-CE_K6s0maV). Frontend Mentor challenges help you improve your coding skills by building realistic projects.",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html --dist-dir ./dist --no-optimize"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "countup.js": "^2.9.0"
+  },
+  "devDependencies": {
+    "parcel": "^2.15.4"
+  }
+}

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <script type="module" src="script.js"></script>
+
+    <title>Frontend Mentor | Results summary component</title>
+  </head>
+  <body>
+    <main>
+      <section class="section">
+        <div class="result-container">
+          <div class="your-result">
+            <p class="result-title">Your Result</p>
+            <p class="result-score">
+              <span class="overall-score">76</span><br />
+              of 100
+            </p>
+            <p class="result-vocab">Great</p>
+            <p class="result-description">
+              You scored higher than 65% of the people who have taken these
+              tests.
+            </p>
+          </div>
+          <div class="summary">
+            <h2 class="summary-title">Summary</h2>
+            <ul class="summary-lists">
+              <!-- Reaction -->
+              <li class="summary-list red--bg">
+                <div class="summary-meta">
+                  <img
+                    class="icon"
+                    src="assets/images/icon-reaction.svg"
+                    alt="reaction-icon"
+                  />
+                  <span class="category">Reaction</span>
+                </div>
+                <div class="summary-score">
+                  <span class="score"></span> / 100
+                </div>
+              </li>
+              <!-- Memory -->
+              <li class="summary-list yellow--bg memory">
+                <div class="summary-meta">
+                  <img
+                    class="icon"
+                    src="assets/images/icon-memory.svg"
+                    alt="memory-icon"
+                  />
+                  <span class="category">Memory</span>
+                </div>
+                <div class="summary-score">
+                  <span class="score"></span> / 100
+                </div>
+              </li>
+              <!-- Verbal -->
+              <li class="summary-list green--bg verbal">
+                <div class="summary-meta">
+                  <img
+                    class="icon"
+                    src="assets/images/icon-verbal.svg"
+                    alt="verbal-icon"
+                  />
+                  <span class="category">Verbal</span>
+                </div>
+                <div class="summary-score">
+                  <span class="score"></span> / 100
+                </div>
+              </li>
+              <!-- Visual -->
+              <li class="summary-list blue--bg visual">
+                <div class="summary-meta">
+                  <img
+                    class="icon"
+                    src="assets/images/icon-visual.svg"
+                    alt="visual-icon"
+                  />
+                  <span class="category">visual</span>
+                </div>
+                <div class="summary-score">
+                  <span class="score"></span> / 100
+                </div>
+              </li>
+            </ul>
+            <button class="summary-btn">Continue</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
